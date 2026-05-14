@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4EA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+    <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Namma-Guru"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#2E3A23"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Community Mentorship App"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnEnglish"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="English"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#455A64" />
+
+            <Button
+                android:id="@+id/btnKannada"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ಕನ್ನಡ"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#455A64"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnFindGuru"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Find Guru"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2E7D32" />
+
+        <Button
+            android:id="@+id/btnRegisterGuru"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Register as Guru"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1565C0"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnCalendar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Class Calendar"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#EF6C00"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnAppreciation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Appreciation"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8E24AA"
+            android:layout_marginTop="12dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Post a thank-you note for your Guru."
+            android:textSize="16sp"
+            android:textColor="#444444"
+            android:layout_marginBottom="20dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wall of Fame"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#8E24AA"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+        <TextView
+            android:id="@+id/tvWallOfFame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wall of Fame notes will appear here"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginTop="4dp" />
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234370940152",
+    "project_id": "nammaguru-f679a",
+    "storage_bucket": "nammaguru-f679a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234370940152:android:17fdc7814e4dfb22a50f0d",
+        "android_client_info": {
+          "package_name": "com.example.nammaguru"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpKyFlFKeKpSQ--brQFShtKw4qlceutc8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

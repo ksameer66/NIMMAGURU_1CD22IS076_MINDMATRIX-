@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4EA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+        <TextView
+            android:id="@+id/tvRegisterTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Register as Guru"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2E3A23"
+            android:layout_marginBottom="16dp" />
+
+
+        <EditText
+            android:id="@+id/etGuruName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Guru Name"
+            android:textColor="#111111"
+            android:textColorHint="#666666"
+
+            android:backgroundTint="#2E7D32" />
+
+        <EditText
+            android:id="@+id/etVillage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Village / Street"
+            android:textColor="#111111"
+            android:textColorHint="#666666"
+
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/etSkills"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Skills e.g. Math, Science"
+            android:textColor="#111111"
+            android:textColorHint="#666666"
+
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/etFreeHours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Free hours e.g. Sunday 10 AM"
+            android:textColor="#111111"
+            android:textColorHint="#666666"
+
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/etContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contact Number"
+            android:inputType="phone"
+            android:textColor="#111111"
+            android:textColorHint="#666666"
+
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/etLanguage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Language e.g. Kannada"
+            android:textColor="#111111"
+            android:textColorHint="#666666"
+
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/btnSaveGuru"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Guru Profile"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:id="@+id/tvRegisterStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:textColor="#2E3A23"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
